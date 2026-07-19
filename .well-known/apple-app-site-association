@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["FVGYXZ5ZCK.com.halltu.BadmintonScore"],
+        "components": [
+          { "/": "/", "comment": "一鍵匯入連結（payload 在 fragment，不比對路徑以外的內容）" }
+        ]
+      }
+    ]
+  }
+}

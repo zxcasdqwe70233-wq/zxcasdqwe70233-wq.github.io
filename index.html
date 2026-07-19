@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>羽球記分 — 邀請連結</title>
+<style>
+  body { font-family: -apple-system, "PingFang TC", "Noto Sans TC", sans-serif;
+         display: flex; min-height: 100vh; align-items: center; justify-content: center;
+         margin: 0; background: #f2f2f7; color: #1d1d1f; }
+  .card { background: #fff; border-radius: 20px; padding: 32px 28px; max-width: 380px;
+          margin: 24px; text-align: center; box-shadow: 0 2px 16px rgba(0,0,0,.06); }
+  .icon { font-size: 56px; }
+  h1 { font-size: 1.3rem; margin: 12px 0 4px; }
+  p { line-height: 1.7; color: #515154; font-size: .95rem; }
+  ol { text-align: left; color: #515154; font-size: .95rem; line-height: 1.9; padding-left: 1.4em; }
+  .hint { font-size: .8rem; color: #86868b; margin-top: 20px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1c1c1e; color: #f2f2f7; }
+    .card { background: #2c2c2e; }
+    p, ol { color: #d1d1d6; }
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="icon">🏸</div>
+  <h1>有人邀請你使用羽球記分</h1>
+  <p id="detail">這是一條「羽球記分」App 的匯入連結。</p>
+  <ol>
+    <li>先在這台 iPhone 安裝「羽球記分」App<br>（測試期間請向邀請你的人索取 TestFlight 安裝連結）</li>
+    <li>安裝完成後，<strong>回到 LINE 重新點一次這條連結</strong>，就會直接開啟 App 完成匯入</li>
+  </ol>
+  <p class="hint">邀請內容只存在這條連結中，不會上傳到任何伺服器。</p>
+</div>
+<script>
+  // fragment 帶有 profile 資料時給個更親切的提示（資料不離開瀏覽器）
+  if (location.hash.startsWith("#p=")) {
+    document.getElementById("detail").textContent = "這條連結包含一份球員 profile，安裝 App 後即可一鍵匯入。";
+  }
+</script>
+</body>
+</html>
