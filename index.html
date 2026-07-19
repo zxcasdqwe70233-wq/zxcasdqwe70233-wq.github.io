@@ -34,9 +34,11 @@
   <p class="hint">邀請內容只存在這條連結中，不會上傳到任何伺服器。</p>
 </div>
 <script>
-  // fragment 帶有 profile 資料時給個更親切的提示（資料不離開瀏覽器）
+  // fragment 帶有資料時給個更親切的提示（資料不離開瀏覽器）
   if (location.hash.startsWith("#p=")) {
     document.getElementById("detail").textContent = "這條連結包含一份球員 profile，安裝 App 後即可一鍵匯入。";
+  } else if (location.hash.startsWith("#z=")) {
+    document.getElementById("detail").textContent = "這條連結包含羽球記分的資料（球員 profile 或比賽戰績），安裝 App 後即可一鍵匯入。";
   }
 </script>
 </body>
